@@ -1,6 +1,6 @@
 # Scripts for "Odometers of the discrete Heisenberg groups are isospectral"
 
-Computations behind the note *Odometers of the discrete Heisenberg groups are isospectral* (Jessica Liu, December 2026; not yet posted). The mathematics and these scripts were written by Claude (Anthropic) agents in a human-designed research program; see the note for how the results were checked.
+Computations behind the note *Odometers of the discrete Heisenberg groups are isospectral* (Jessica Liu, December 2026; aiXiv:2612.04424, https://aixiv.online/abs/2612.04424). The mathematics and these scripts were written by Claude (Anthropic) agents in a human-designed research program; see the note for how the results were checked.
 
 Plain Python 3 (standard library only). Run each from this folder, e.g. `python3 bf_gassmann.py 9`.
 Times are on a laptop. Two helpers are imported, not run: `groups.py` (used by `heis_gassmann.py`, `sha_verify.py`,
